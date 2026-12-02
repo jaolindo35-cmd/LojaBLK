@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="BLK DISTRICT — streetwear independente. Vista sua identidade. Não siga padrões.">
+  <title>BLK DISTRICT — Your style. Your rules.</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">FRETE GRÁTIS acima de R$ 299 · CUPOM <b>BLK10</b> dá 10% OFF</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="BLK District - Início">BLK<span class="brand-light">DISTRICT</span><sup>®</sup></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#home">Início</a><a href="#colecoes">Coleções</a>
+      <a href="#catalogo" data-category="OVERSIZED COLLECTION">Oversized</a>
+      <a href="#catalogo" data-category="SHOULDER BAG COLLECTION">Shoulder bags</a>
+      <a href="#catalogo" data-category="CARGO PANTS COLLECTION">Calças</a>
+      <a href="#catalogo" data-category="OVERSIZED JACKET COLLECTION">Jaquetas</a>
+    </nav>
+    <div class="tools">
+      <label class="search" aria-label="Pesquisa">⌕ <input id="search" placeholder="Buscar peças..." aria-label="Buscar produtos"></label>
+      <button class="icon-btn" id="fav-toggle" aria-label="Ver favoritos">♡ <span class="desktop-label">Favoritos</span></button>
+      <button class="icon-btn account-open" aria-label="Minha conta">♙ <span class="desktop-label">Conta</span></button>
+      <button class="icon-btn cart-open" aria-label="Abrir sacola">Sacola <i id="cart-count">0</i></button>
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BLK DISTRICT / EST. 2025</p>
+        <h1>YOUR STYLE.<br><em>YOUR RULES.</em></h1>
+        <p class="hero-sub">Vista sua identidade. Não siga padrões.</p>
+        <a class="button button-light" href="#catalogo">EXPLORAR COLEÇÃO <span>↗</span></a>
+        <div class="hero-index">01 <span></span> BLK / 001</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Editorial streetwear nas ruas da cidade">
+        <div class="image-tag">SP / BR<br>23°32' S</div><div class="hero-caption">OWN THE STREETS<br><b>BLK DISTRICT / DROP 01</b></div>
+      </div>
+      <div class="hero-mark">BLK.</div>
+    </section>
+    <div class="ticker" aria-label="Manifesto"><div>SEM PERMISSÃO. SEM LIMITES. <b>✳</b> FEITO NA RUA. FEITO PRA VOCÊ. <b>✳</b> SEM PERMISSÃO. SEM LIMITES. <b>✳</b> FEITO NA RUA.</div></div>
+    <section class="section" id="lancamentos">
+      <div class="section-head"><div><p class="eyebrow">COLEÇÃO PRINCIPAL / QUATRO MODELOS</p><h2>Streetwear. <em>Sem excesso.</em></h2></div><a class="text-link" href="#catalogo">VER A COLEÇÃO ↗</a></div>
+      <p class="photo-disclaimer">Fotos reais de referência de bancos de imagens — não são fotos dos produtos BLK DISTRICT nem indicam parceria com as pessoas ou marcas retratadas.</p>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-art"><span>BLK</span><small>BLK DISTRICT — BUILT FOR THE BOLD</small></div>
+      <div class="manifesto-copy"><p class="eyebrow">MAIS QUE ROUPA. É POSICIONAMENTO.</p><h2>O seu estilo.<br><em>As suas regras.</em></h2><p>Feita de concreto, cultura e atitude. Peças para durar — no tecido e na memória. Vista quem você é, sem pedir licença.</p><a href="#catalogo" class="text-link">CONHEÇA O DROP ↗</a></div>
+    </section>
+    <section class="limited">
+      <div><p class="eyebrow">DROP LIMITADO / SEM REPOSIÇÃO GARANTIDA</p><h2>Quando acaba,<br><em>acabou.</em></h2><a href="#catalogo" class="button button-light">GARANTA A SUA <span>↗</span></a></div>
+      <p>Peças selecionadas em quantidades pequenas.<br>Feitas para quem chegou primeiro.</p>
+    </section>
+    <section class="category-feature" id="colecoes">
+      <div><p class="eyebrow">COLEÇÃO PRINCIPAL</p><h2>Quatro modelos.<br><em>Zero excessos.</em></h2></div>
+      <div class="category-row" id="categories"></div>
+    </section>
+    <section class="section catalog" id="catalogo">
+      <div class="section-head"><div><p class="eyebrow">FEITO PARA A CIDADE</p><h2>Shop <em>all.</em></h2></div>
+        <div class="filter-tools"><select id="category-filter" aria-label="Filtrar categoria"><option value="all">Todas as categorias</option></select>
+          <select id="size-filter" aria-label="Filtrar tamanho"><option value="all">Todos os tamanhos</option></select>
+          <select id="color-filter" aria-label="Filtrar cor"><option value="all">Todas as cores</option></select>
+          <select id="brand-filter" aria-label="Filtrar marca"><option value="all">Todas as marcas</option></select>
+          <select id="availability-filter" aria-label="Filtrar disponibilidade"><option value="all">Disponibilidade</option><option value="available">Em estoque</option></select>
+          <select id="sort-filter" aria-label="Ordenar produtos"><option value="featured">Em destaque</option><option value="newest">Mais recentes</option><option value="sales">Mais vendidos</option><option value="low">Menor preço</option><option value="high">Maior preço</option></select>
+        </div>
+      </div>
+      <div class="price-filter"><label for="price-filter">Preço máximo <output id="price-output"></output></label><input id="price-filter" type="range" min="99" max="400" value="400"></div>
+      <p class="photo-disclaimer">Imagens stock ilustrativas; consulte a descrição da peça. As fotografias não representam produtos oficiais da BLK DISTRICT.</p>
+      <div class="product-grid" id="product-grid"></div><p class="empty hidden" id="empty">Nenhuma peça encontrada. Ajuste os filtros e tente de novo.</p>
+    </section>
+    <section class="newsletter"><div><p class="eyebrow">ENTRE PARA O NOSSO MUNDO</p><h2>Novidades direto<br>do <em>district.</em></h2></div>
+      <form id="newsletter-form"><label for="newsletter-email">Drops, histórias e acesso antecipado.</label><div class="email-row"><input id="newsletter-email" type="email" placeholder="Seu melhor e-mail" required><button>QUERO ENTRAR ↗</button></div><small id="newsletter-feedback">Sem spam. Só o que vale a pena.</small></form>
+    </section>
+  </main>
+  <footer id="sobre"><a class="brand" href="#home">BLK<span class="brand-light">DISTRICT</span><sup>®</sup></a><p>YOUR STYLE. YOUR RULES. <span>© 2025 BLK DISTRICT</span></p><div><a href="#lancamentos">NOVIDADES ↗</a><a href="#catalogo">CATÁLOGO</a><button class="text-link admin-open" type="button">PAINEL DEMO ↗</button></div><small>Trabalho academico Ifac-Campus Sena madureira</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Sacola de compras" aria-modal="true">
+    <div class="drawer-head"><div><p class="eyebrow">SEU PEDIDO</p><h2>Sacola <em>(<span id="drawer-count">0</span>)</em></h2></div><button class="close-btn" data-close aria-label="Fechar sacola">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-bottom"><form id="coupon-form"><input id="coupon" placeholder="Cupom de desconto" aria-label="Cupom de desconto"><button>APLICAR</button></form><p id="coupon-feedback" class="coupon-feedback" role="status"></p>
+      <div class="shipping"><span id="shipping-text">Adicione produtos para calcular o frete.</span><div class="progress"><i id="shipping-progress"></i></div></div>
+      <div class="total-line"><span>Subtotal</span><b id="subtotal">R$ 0,00</b></div><div class="total-line discount-line hidden" id="discount-line"><span>Desconto</span><b id="discount-value">− R$ 0,00</b></div><div class="total-line grand"><span>Total</span><b id="total">R$ 0,00</b></div>
+      <button class="button button-dark checkout-open" id="checkout-open">FINALIZAR COMPRA <span>↗</span></button><button class="continue" data-close>CONTINUAR COMPRANDO</button>
+    </div>
+  </aside>
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-label="Detalhes do produto"><button class="close-btn modal-close" data-close aria-label="Fechar">×</button><div id="product-detail"></div></div>
+  <div class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Finalizar compra"><button class="close-btn modal-close" data-close aria-label="Fechar">×</button><div id="checkout-content"></div></div>
+  <div class="modal size-guide-modal" id="size-guide-modal" role="dialog" aria-modal="true" aria-label="Guia de medidas"><button class="close-btn modal-close" data-size-close aria-label="Fechar guia de medidas">×</button><div id="size-guide-content"></div></div>
+  <div class="modal account-modal" id="account-modal" role="dialog" aria-modal="true" aria-label="Minha conta"><button class="close-btn modal-close" data-close aria-label="Fechar">×</button><div id="account-content"></div></div>
+  <div class="modal admin-modal" id="admin-modal" role="dialog" aria-modal="true" aria-label="Painel administrativo"><button class="close-btn modal-close" data-close aria-label="Fechar">×</button><div id="admin-content"></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
